@@ -1,6 +1,6 @@
 # Push desk_pet to GitHub (run after creating an empty repo on github.com)
 # Usage:
-#   powershell -ExecutionPolicy Bypass -File scripts\push_github.ps1 -RepoUrl https://github.com/YOUR_USER/desk_pet.git
+#   powershell -ExecutionPolicy Bypass -File scripts\push_github.ps1 -RepoUrl https://github.com/yeniwu46-max/onDesk.git
 
 param(
     [Parameter(Mandatory = $true)]
