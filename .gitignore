@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build / deploy
+dist/
+build/
+*.spec.bak
+
+# User-local settings
+assets/settings.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Optional: keep sources/ out if you only ship sprites (uncomment if needed)
+# assets/sources/
