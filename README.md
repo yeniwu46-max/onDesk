@@ -2,6 +2,24 @@
 
 Windows 透明置顶桌面宠物，基于 Python + PySide6。角色素材通过 `assets/manifest.json` 配置，支持 AI 生成多帧 PNG 替换。
 
+## 上传到 GitHub
+
+本地已初始化 Git 并完成首次提交。你只需登录 GitHub 后执行：
+
+```powershell
+cd f:\homework\desk_pet
+gh auth login
+gh repo create desk_pet --public --source=. --remote=origin --push
+```
+
+若仓库已在 GitHub 上创建（空仓库），改用：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\push_github.ps1 -RepoUrl https://github.com/你的用户名/desk_pet.git
+```
+
+`dist/`、`.venv/`、个人设置 `assets/settings.json` 不会上传（见 `.gitignore`）。
+
 ## 快速开始
 
 ```powershell
