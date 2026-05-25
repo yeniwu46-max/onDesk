@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Q 版桌面宠物 (Desk Pet)
 
 Windows 透明置顶桌面宠物，基于 Python + PySide6。角色素材通过 `assets/manifest.json` 配置，支持 AI 生成多帧 PNG 替换。
@@ -144,3 +145,7 @@ powershell -ExecutionPolicy Bypass -File scripts\deploy.ps1
 ## 版权
 
 参考图/角色若为他人 OC，请勿未授权商用或二次发布。
+=======
+# onDesk
+桌宠
+>>>>>>> 58dbd9c523226426830079a0b937e42a96878491
